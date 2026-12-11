@@ -1,1 +1,18 @@
 /* Add CSS Styling */
+.sel-btn {
+    font-size: 2.5rem;
+    border: 3px solid black;
+}
+
+.sel-btn.btn-1 {
+    background-color: #463730;
+    color: white;
+}
+
+.sel-btn.btn-2 {
+    background-color: bisque;
+    color: black;
+    
+}
+
+
